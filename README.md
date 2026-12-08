@@ -12,7 +12,7 @@
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,ts,angular,kotlin,python,postgres,prisma,supabase,git&theme=dark" alt="Stack"/>
+  <img src="https://skillicons.dev/icons?i=nestjs,ts,angular,kotlin,androidstudio,python,postgres,prisma,supabase,docker,git&theme=dark" alt="Stack"/>
 </p>
 <p align="center"><sub>También: Flask · PySide6 · Twilio · API de Claude · Looker Studio · Astro</sub></p>
 
@@ -23,6 +23,7 @@
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [**Mantha**](https://github.com/AlejandroVillarreall/Mantha) | Sistema de pedidos por WhatsApp con IA para restaurantes (multi-restaurante). En uso con su primer cliente, Crunchi Sushi. | NestJS · Prisma · Supabase · Claude |
+| [**Saldo+**](https://github.com/AlejandroVillarreall/saldo-plus-showcase) 🔒 | Sistema de registro de chips y recargas para una red de puntos de venta: app Android para empleados, panel web para administradores y backend central. Código privado. | Kotlin · Angular · NestJS · Prisma · PostgreSQL |
 | [**PHONEX**](https://github.com/AlejandroVillarreall/phonex) | Automatización de llamadas telefónicas, con versión web full-stack y versión de escritorio. | Angular · NestJS · Kotlin · Python/PySide6 |
 | [**WhatsApp Bot**](https://github.com/AlejandroVillarreall/whatsapp-bot) | Bot conversacional de WhatsApp con IA y tareas programadas. | Python · Flask · Twilio · Claude |
 | **Detección de placas** | Reconocimiento de placas de automóviles con visión por computadora. | Python · Visión por computadora |
