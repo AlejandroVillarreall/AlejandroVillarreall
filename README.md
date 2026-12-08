@@ -27,7 +27,7 @@
 | [**PHONEX**](https://github.com/AlejandroVillarreall/phonex) | Automatización de llamadas telefónicas, con versión web full-stack y versión de escritorio. | Angular · NestJS · Kotlin · Python/PySide6 |
 | [**WhatsApp Bot**](https://github.com/AlejandroVillarreall/whatsapp-bot) | Bot conversacional de WhatsApp con IA y tareas programadas. | Python · Flask · Twilio · Claude |
 | **Detección de placas** | Reconocimiento de placas de automóviles con visión por computadora. | Python · Visión por computadora |
-| **Bio Gea** | Sitio web para una fundación que organiza colectas de víveres. | Astro · AstroWind |
+| [**Bio Gea**](https://github.com/AlejandroVillarreall/biogea) | Sitio web para una fundación que organiza colectas de víveres. | Astro · AstroWind |
 
 ---
 
